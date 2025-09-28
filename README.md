@@ -1,4 +1,5 @@
-# Anomaly_Detection_toolkit
+# Anomaly Detection Toolkit
+
 This file contains anomaly detection related script/model/automation, and explanation.
 
 ## Outline
@@ -188,6 +189,3 @@ https://medium.com/@injure21/feature-engineering-for-unsupervised-outlier-detect
 ### Evaluation
 
 https://medium.com/@injure21/outlier-detection-evaluation-4e58439f8299
-
-
-
